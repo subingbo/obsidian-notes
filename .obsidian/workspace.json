@@ -37,12 +37,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "算法/算法笔记.md",
+                "file": "实验经验/实验经验.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "算法笔记"
+              "title": "实验经验"
             }
           }
         ],
@@ -224,11 +227,13 @@
   },
   "active": "4c4b8013c054b608",
   "lastOpenFiles": [
+    "算法/算法笔记.md",
+    "实验经验/实验经验.md",
+    "实验经验",
     "库洛面试学习/面试笔试错题复习笔记20261124.md",
     "库洛面试学习/阶段性总结261125.md",
     "库洛面试学习/大根堆注意点.md",
     "库洛面试学习/错题总结.md",
-    "算法/算法笔记.md",
     "未命名.md",
     "算法",
     "库洛面试学习/Spring事务.md",
