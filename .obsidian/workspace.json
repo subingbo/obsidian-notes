@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "算法/算法笔记.md",
+                "file": "基础笔记/基本功.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -45,7 +45,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "算法笔记"
+              "title": "基本功"
             }
           }
         ],
@@ -227,8 +227,10 @@
   },
   "active": "4c4b8013c054b608",
   "lastOpenFiles": [
-    "实验经验/实验经验.md",
     "算法/算法笔记.md",
+    "基础笔记/基本功.md",
+    "基础笔记",
+    "实验经验/实验经验.md",
     "实验经验",
     "库洛面试学习/面试笔试错题复习笔记20261124.md",
     "库洛面试学习/阶段性总结261125.md",
